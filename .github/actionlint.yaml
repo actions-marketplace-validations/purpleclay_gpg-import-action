@@ -1,0 +1,11 @@
+self-hosted-runner:
+  # GitHub-hosted runners not yet known to actionlint
+  labels:
+    - ubuntu-26.04
+    - ubuntu-26.04-arm
+
+# actionlint v1.7.12 predates GitHub's self-repository ($/) uses: syntax
+paths:
+  .github/workflows/*.yml:
+    ignore:
+      - 'specifying action "\$/" in invalid format'
